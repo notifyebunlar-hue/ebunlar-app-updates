@@ -1,8 +1,8 @@
 {
-  "version": "1.0.35",
-  "url": "https://github.com/notifyebunlar-hue/ebunlar-app-updates/releases/download/v1.0.35/bundle.zip",
-  "checksum": "7f2c7a8589121d2ef0dd3237a197dc302f6cb08a97dc99bef4f7477d4c1c2a86",
-  "builtAt": 1796669437873,
+  "version": "1.0.37",
+  "url": "https://github.com/notifyebunlar-hue/ebunlar-app-updates/releases/download/v1.0.37/bundle.zip",
+  "checksum": "49ed4aaaa154f8ae54a8b86e7d0aa4ba8eab01359dddd3675480da95ab926a2c",
+  "builtAt": 1796669849832,
   "minNativeBuild": 1,
   "commit": "29a21f6"
 }
